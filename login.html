@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            background: linear-gradient(to right, black,rgb(241, 224, 224),grey);
+        }
+        section{
+            background-image: url(bg.jpeg);
+            background-repeat: no-repeat;    
+            background-position: center;             
+        }
+         img{
+            width:100px;
+            height: 100px;
+        }
+        .hii{
+            display: flex;
+        }
+        .sound{
+            padding-top:15px ;
+            padding-left: 10px;
+            color: white;
+        }
+        nav {
+            display: flex;
+            justify-content: space-between;
+        }
+        nav a{
+            padding-top: 40px;
+            font-size: larger;
+            color: white;
+            text-decoration: none;
+        }
+     button {
+            padding: 5px 15px;
+            width: 120px;
+            height: 45px;
+            margin-top: 33px;
+            margin-right: 10px;
+            border-radius: 200px;
+            color: rgb(252, 252, 252);
+            border: solid;
+            background-color: rgb(101, 115, 244);
+            font-size: 15px;
+            font-weight: bold;
+        }
+        button:hover{
+            background-color: blue;
+        }
+        .ab{
+            padding-left: 50px;
+        }
+        #a{
+            font-size: 50px;
+            font-style:italic;
+            font-weight: bold;
+            color: rgb(255, 255, 255);
+        }
+        #b{
+            font-size: 23px;
+            font-style:italic;
+            font-weight:bold;
+            color: white;
+        }
+        #c{
+            font-size: 20px;
+            font-style:italic;
+            font-weight:normal;
+            color: white;
+        }
+        .abb{
+            text-align: center;
+            color:  blue;
+        }
+        .hi{
+            display: flex;
+            justify-content: space-evenly;
+        }
+        .hello{
+            background-color: rgb(242, 235, 235);
+            padding-top: 20px;
+            text-align: center;
+            border-radius: 20px;
+            color: rgb(31, 10, 220);
+        }
+        .hello p{
+            color: black;
+        }
+        .btn{
+            background-color: transparent;
+        }
+    </style>
+</head>
+<body>
+<section>
+    <nav>
+        <div class="hii">
+        <img src="logo.png" alt="Sound Watch">
+        <div class="sound">
+        <h1>Sound Watch</h1></div></div>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Features</a>
+        <a href="#">Contact</a>
+        <button class="btn">Login</button>
+        <button>Sign Up</button>
+
+    </nav><br>
+<p>
+    <div class="ab">
+    <div id="a">
+    Sound Watch<br></div>
+    <div id="b">
+    Intelligent Sound Monitoring<br><br></div>
+    <div id="c">
+    Listen Smarter. Detect Faster. Act with Confidence.</div>
+</p>
+<button>Get Started</button>
+<button class="btn">Learn More</button></div><br></section>
+<h1 class="abb">Key Features</h1><br>
+<div class="hi">
+<div class="hello">
+    <svg xmlns="http://www.w3.org/2000/svg" width="200" height="45" fill="currentColor" class="bi bi-bar-chart-fill" viewBox="0 0 16 16">
+  <path d="M1 11a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1zm5-4a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v7a1 1 0 0 1-1 1H7a1 1 0 0 1-1-1zm5-5a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1h-2a1 1 0 0 1-1-1z"/>
+</svg>
+    <p>Real-time Sound Monitoring</p>
+</div>
+<div class="hello">
+    <svg xmlns="http://www.w3.org/2000/svg" width="200" height="45" fill="currentColor" class="bi bi-lightning-fill" viewBox="0 0 16 16">
+  <path d="M5.52.359A.5.5 0 0 1 6 0h4a.5.5 0 0 1 .474.658L8.694 6H12.5a.5.5 0 0 1 .395.807l-7 9a.5.5 0 0 1-.873-.454L6.823 9.5H3.5a.5.5 0 0 1-.48-.641z"/>
+</svg>
+    <p>AI-Powered Noise Detection</p>
+</div>
+<div class="hello">
+    <svg xmlns="http://www.w3.org/2000/svg" width="200" height="45" fill="currentColor" class="bi bi-bell-fill" viewBox="0 0 16 16">
+  <path d="M8 16a2 2 0 0 0 2-2H6a2 2 0 0 0 2 2m.995-14.901a1 1 0 1 0-1.99 0A5 5 0 0 0 3 6c0 1.098-.5 6-2 7h14c-1.5-1-2-5.902-2-7 0-2.42-1.72-4.44-4.005-4.901"/>
+</svg>
+    <p>Instant Alerts</p>
+</div>
+<div class="hello">
+    <svg xmlns="http://www.w3.org/2000/svg" width="200" height="45" fill="currentColor" class="bi bi-graph-up-arrow" viewBox="0 0 16 16">
+  <path fill-rule="evenodd" d="M0 0h1v15h15v1H0zm10 3.5a.5.5 0 0 1 .5-.5h4a.5.5 0 0 1 .5.5v4a.5.5 0 0 1-1 0V4.9l-3.613 4.417a.5.5 0 0 1-.74.037L7.06 6.767l-3.656 5.027a.5.5 0 0 1-.808-.588l4-5.5a.5.5 0 0 1 .758-.06l2.609 2.61L13.445 4H10.5a.5.5 0 0 1-.5-.5"/>
+</svg>
+    <p>Detailed Reports</p>
+</div></div>
+</body>
+</html>
